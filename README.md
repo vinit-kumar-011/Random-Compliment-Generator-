@@ -1,2 +1,14 @@
-# Random-Compliment-Generator-
-This is a Random compliment generator with a terminal menu for multiple actions like, getting a random compliment, adding a custom compliment, viewing whole compliment list, deleting a compliment.
+# Random compliment generator
+
+A learning exercise for a terminal-based compliment manager.
+
+**Status:** Concept only in this repository. The current branch does not contain implementation code.
+
+## Intended functionality
+
+- Display a random compliment.
+- Add custom compliments.
+- View saved compliments.
+- Delete a compliment.
+
+Retained as a record of an early programming exercise.
